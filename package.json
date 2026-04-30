@@ -2,21 +2,20 @@
   "name": "currency-conversation-fe",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "yarn@4.9.1",
   "workspaces": [
     "server"
   ],
   "scripts": {
     "dev": "next dev",
-    "dev:server": "yarn workspace server dev",
+    "dev:server": "npm run dev -w server",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "type-check": "tsc --noEmit",
     "test": "jest --passWithNoTests",
     "test:watch": "jest --watch",
-    "server:build": "yarn workspace server build",
-    "server:test": "yarn workspace server test",
+    "server:build": "npm run build -w server",
+    "server:test": "npm run test -w server",
     "prisma:generate": "prisma generate --schema=server/prisma/schema.prisma"
   },
   "dependencies": {

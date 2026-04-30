@@ -2,18 +2,18 @@
 ARG NODE_VERSION=22
 
 FROM node:${NODE_VERSION}-alpine AS deps
-RUN apk add --no-cache libc6-compat openssl
+RUN apk add --no-cache libc6-compat openssl openssl-dev
 WORKDIR /app
-COPY package.json yarn.lock* .yarnrc.yml ./
-RUN yarn install --immutable
+COPY package.json package-lock.json* ./
+RUN npm ci
 
 FROM node:${NODE_VERSION}-alpine AS builder
-RUN apk add --no-cache openssl
+RUN apk add --no-cache openssl openssl-dev
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-RUN yarn prisma:generate
-RUN yarn build
+RUN npm run prisma:generate
+RUN npm run build
 
 FROM node:${NODE_VERSION}-alpine AS runner
 RUN apk add --no-cache openssl curl
