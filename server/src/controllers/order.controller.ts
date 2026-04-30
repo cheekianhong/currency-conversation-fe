@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/controllers/order.controller.ts
+// server/src/controllers/order.controller.ts
 import type { Response } from "express";
 
 import { AppError } from "@/lib/app-error";

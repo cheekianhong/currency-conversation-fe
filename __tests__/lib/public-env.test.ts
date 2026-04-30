@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/__tests__/lib/public-env.test.ts
+// __tests__/lib/public-env.test.ts
 import { z } from "zod";
 
 describe("public env schema", () => {

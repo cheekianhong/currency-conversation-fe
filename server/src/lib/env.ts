@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/lib/env.ts
+// server/src/lib/env.ts
 import { z } from "zod";
 
 const serverEnvSchema = z.object({
@@ -6,7 +6,7 @@ const serverEnvSchema = z.object({
   PORT: z.coerce.number().int().positive(),
   DATABASE_URL: z.string().url(),
   JWT_SECRET: z.string().min(32),
-  CORS_ORIGIN: z.string().url(),
+  CORS_ORIGIN: z.string().min(1),
   REDIS_URL: z.string().url(),
   REDIS_PASSWORD: z.string().min(1),
 });
@@ -22,7 +22,9 @@ const parsed = serverEnvSchema.safeParse({
 });
 
 if (!parsed.success) {
-  const message = parsed.error.errors.map((error) => `${error.path.join(".")}: ${error.message}`).join("; ");
+  const message = parsed.error.errors
+    .map((error) => `${error.path.join(".")}: ${error.message}`)
+    .join("; ");
   throw new Error(`Server environment validation failed: ${message}`);
 }
 

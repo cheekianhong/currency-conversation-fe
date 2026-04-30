@@ -1,8 +1,8 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/app/page.tsx
-import { redirect } from "next/navigation";
+// app/page.tsx
+import CurrencyConverter from "@/components/currency-converter/CurrencyConverter";
 
-const HomePage = (): never => {
-  redirect("/products");
+const HomePage = () => {
+  return <CurrencyConverter />;
 };
 
 export default HomePage;

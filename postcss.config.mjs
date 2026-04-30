@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/postcss.config.mjs
+// postcss.config.mjs
 const config = {
   plugins: {
     "@tailwindcss/postcss": {},

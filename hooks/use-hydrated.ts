@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/hooks/use-hydrated.ts
+// hooks/use-hydrated.ts
 "use client";
 
 import { useEffect, useState } from "react";

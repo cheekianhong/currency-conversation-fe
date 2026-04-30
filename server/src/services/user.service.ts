@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/services/user.service.ts
+// server/src/services/user.service.ts
 import bcrypt from "bcryptjs";
 import type { User } from "@prisma/client";
 
@@ -11,8 +11,13 @@ interface RegisterUserInput {
   password: string;
 }
 
-export const registerUser = async (input: RegisterUserInput): Promise<Pick<User, "id" | "email" | "name" | "role">> => {
-  const existingUser = await prisma.user.findUnique({ where: { email: input.email }, select: { id: true } });
+export const registerUser = async (
+  input: RegisterUserInput,
+): Promise<Pick<User, "id" | "email" | "name" | "role">> => {
+  const existingUser = await prisma.user.findUnique({
+    where: { email: input.email },
+    select: { id: true },
+  });
   if (existingUser) {
     throw new AppError("Email is already in use", 409, "EMAIL_EXISTS");
   }

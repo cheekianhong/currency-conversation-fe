@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/services/cart.service.ts
+// server/src/services/cart.service.ts
 import { AppError } from "@/lib/app-error";
 import { prisma } from "@/lib/prisma";
 

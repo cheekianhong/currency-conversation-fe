@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/product.ts
+// types/product.ts
 export interface Product {
   id: string;
   name: string;

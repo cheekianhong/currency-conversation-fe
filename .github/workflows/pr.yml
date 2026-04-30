@@ -1,4 +1,4 @@
-# /Users/kianhongchee/Projects/currency-conversation-fe/.github/workflows/pr.yml
+# .github/workflows/pr.yml
 name: PR Checks
 
 on:

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/lib/app-error.ts
+// server/src/lib/app-error.ts
 export class AppError extends Error {
   public readonly statusCode: number;
   public readonly code: string;

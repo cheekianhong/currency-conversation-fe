@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/routes/order.route.ts
+// server/src/routes/order.route.ts
 import { Router } from "express";
 
 import { checkoutController } from "@/controllers/order.controller";
@@ -9,4 +9,9 @@ import { checkoutSchema } from "@/validations/order";
 
 export const orderRouter = Router();
 
-orderRouter.post("/orders/checkout", requireAuth, validateBody(checkoutSchema), asyncHandler(checkoutController));
+orderRouter.post(
+  "/orders/checkout",
+  requireAuth,
+  validateBody(checkoutSchema),
+  asyncHandler(checkoutController),
+);

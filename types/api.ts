@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/api.ts
+// types/api.ts
 export interface ApiError {
   code: string;
   message: string;

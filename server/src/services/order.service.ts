@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/services/order.service.ts
+// server/src/services/order.service.ts
 import type { OrderStatus, Prisma } from "@prisma/client";
 
 import { AppError } from "@/lib/app-error";

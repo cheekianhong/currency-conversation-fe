@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/validations/cart.ts
+// server/src/validations/cart.ts
 import { z } from "zod";
 
 export const addToCartSchema = z.object({

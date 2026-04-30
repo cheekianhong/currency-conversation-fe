@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/routes/product.route.ts
+// server/src/routes/product.route.ts
 import { Router } from "express";
 
 import { listProductsController } from "@/controllers/product.controller";

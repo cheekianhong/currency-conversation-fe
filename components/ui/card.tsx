@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/components/ui/card.tsx
+// components/ui/card.tsx
 import type { HTMLAttributes, ReactNode } from "react";
 
 import { cn } from "@/lib/utils";

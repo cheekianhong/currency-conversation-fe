@@ -16,7 +16,6 @@ volumes:
     driver: local
 
 services:
-
   # ── PostgreSQL Database ──────────────────────
   db:
     image: postgres:16-alpine
@@ -34,7 +33,11 @@ services:
       - postgres_data:/var/lib/postgresql/data
       - ./server/prisma/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ecommerce_user} -d ${POSTGRES_DB:-ecommerce_db}"]
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-ecommerce_user} -d ${POSTGRES_DB:-ecommerce_db}",
+        ]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -111,7 +114,7 @@ services:
       - "3000:3000"
     environment:
       NODE_ENV: ${NODE_ENV:-development}
-      NEXTAUTH_URL: ${NEXTAUTH_URL:-http://localhost:3000}
+      # NEXTAUTH_URL: ${NEXTAUTH_URL:-http://localhost:3000}
       NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
       NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:4000}
       # Internal container-to-container URL for server components

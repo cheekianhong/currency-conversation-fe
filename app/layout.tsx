@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/app/layout.tsx
+// app/layout.tsx
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 

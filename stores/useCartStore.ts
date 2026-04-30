@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/stores/useCartStore.ts
+// stores/useCartStore.ts
 "use client";
 
 import { produce } from "immer";

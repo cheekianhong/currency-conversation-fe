@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/services/product.service.ts
+// server/src/services/product.service.ts
 import type { Product } from "@prisma/client";
 
 import { prisma } from "@/lib/prisma";

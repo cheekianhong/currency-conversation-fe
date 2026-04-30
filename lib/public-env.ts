@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/lib/public-env.ts
+// lib/public-env.ts
 import { z } from "zod";
 
 const publicEnvSchema = z.object({

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/components/ui/label.tsx
+// components/ui/label.tsx
 import * as LabelPrimitive from "@radix-ui/react-label";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 

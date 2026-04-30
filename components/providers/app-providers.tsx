@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/components/providers/app-providers.tsx
+// components/providers/app-providers.tsx
 "use client";
 
 import { QueryClientProvider } from "@tanstack/react-query";

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/routes/health.route.ts
+// server/src/routes/health.route.ts
 import { Router } from "express";
 
 import { healthController } from "@/controllers/health.controller";

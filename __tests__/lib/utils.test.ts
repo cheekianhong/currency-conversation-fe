@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/__tests__/lib/utils.test.ts
+// __tests__/lib/utils.test.ts
 import { cn } from "@/lib/utils";
 
 describe("cn", () => {

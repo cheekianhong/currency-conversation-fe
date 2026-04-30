@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/__tests__/components/login-form.spec.tsx
+// __tests__/components/login-form.spec.tsx
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { render, screen } from "@testing-library/react";
 

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/lib/async-handler.ts
+// server/src/lib/async-handler.ts
 import type { NextFunction, Request, RequestHandler, Response } from "express";
 
 export const asyncHandler = (

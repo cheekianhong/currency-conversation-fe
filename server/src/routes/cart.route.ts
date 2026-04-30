@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/routes/cart.route.ts
+// server/src/routes/cart.route.ts
 import { Router } from "express";
 
 import { addToCartController, getCartController } from "@/controllers/cart.controller";
@@ -10,4 +10,9 @@ import { addToCartSchema } from "@/validations/cart";
 export const cartRouter = Router();
 
 cartRouter.get("/cart", requireAuth, asyncHandler(getCartController));
-cartRouter.post("/cart", requireAuth, validateBody(addToCartSchema), asyncHandler(addToCartController));
+cartRouter.post(
+  "/cart",
+  requireAuth,
+  validateBody(addToCartSchema),
+  asyncHandler(addToCartController),
+);

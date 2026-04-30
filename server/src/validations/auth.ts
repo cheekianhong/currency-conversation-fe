@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/validations/auth.ts
+// server/src/validations/auth.ts
 import { z } from "zod";
 
 export const registerSchema = z.object({

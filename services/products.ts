@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/services/products.ts
+// services/products.ts
 import { useQuery, type UseQueryResult } from "@tanstack/react-query";
 
 import { publicEnv } from "@/lib/public-env";

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/index.test.ts
+// server/src/index.test.ts
 import request from "supertest";
 
 import { app } from "./index";

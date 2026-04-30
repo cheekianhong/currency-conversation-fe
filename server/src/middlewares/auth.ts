@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/middlewares/auth.ts
+// server/src/middlewares/auth.ts
 import type { NextFunction, Request, Response } from "express";
 import jwt from "jsonwebtoken";
 

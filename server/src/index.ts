@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/index.ts
+// server/src/index.ts
 import cookieParser from "cookie-parser";
 import cors from "cors";
 import express from "express";
@@ -18,7 +18,7 @@ export const app = express();
 
 app.use(
   cors({
-    origin: env.CORS_ORIGIN,
+    origin: (env.CORS_ORIGIN || "").split(",").map((origin) => origin.trim()),
     credentials: true,
   }),
 );

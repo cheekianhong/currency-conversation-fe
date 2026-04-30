@@ -1,4 +1,4 @@
-# /Users/kianhongchee/Projects/currency-conversation-fe/.github/workflows/main.yml
+# .github/workflows/main.yml
 name: Main Deploy
 
 on:

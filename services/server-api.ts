@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/services/server-api.ts
+// services/server-api.ts
 import { env } from "@/lib/env";
 import type { CartSummary } from "@/types/cart";
 import type { PaginatedProducts } from "@/types/product";
@@ -11,9 +11,12 @@ interface ApiEnvelope<TData> {
 
 export const fetchProductsServer = async (): Promise<PaginatedProducts> => {
   try {
-    const response = await fetch(`${env.INTERNAL_API_URL}/api/v1/products?page=1&pageSize=12`, {
-      next: { revalidate: 60 },
-    });
+    const response = await fetch(
+      `${env.NEXT_PUBLIC_INTERNAL_API_URL}/api/v1/products?page=1&pageSize=12`,
+      {
+        next: { revalidate: 60 },
+      },
+    );
     if (!response.ok) {
       return { items: [], page: 1, pageSize: 12, total: 0 };
     }
@@ -28,7 +31,7 @@ export const fetchProductsServer = async (): Promise<PaginatedProducts> => {
 };
 
 export const fetchCartServer = async (cookieHeader: string): Promise<CartSummary | null> => {
-  const response = await fetch(`${env.INTERNAL_API_URL}/api/v1/cart`, {
+  const response = await fetch(`${env.NEXT_PUBLIC_INTERNAL_API_URL}/api/v1/cart`, {
     headers: {
       cookie: cookieHeader,
     },

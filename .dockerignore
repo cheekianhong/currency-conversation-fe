@@ -1,4 +1,4 @@
-# /Users/kianhongchee/Projects/currency-conversation-fe/.dockerignore
+# .dockerignore
 node_modules
 .env
 .git

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/middlewares/rate-limit.ts
+// server/src/middlewares/rate-limit.ts
 import { rateLimit } from "express-rate-limit";
 import Redis from "ioredis";
 import { RedisStore, type RedisReply } from "rate-limit-redis";

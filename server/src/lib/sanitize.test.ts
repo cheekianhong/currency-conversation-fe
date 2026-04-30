@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/lib/sanitize.test.ts
+// server/src/lib/sanitize.test.ts
 import { sanitizeText } from "@/lib/sanitize";
 
 describe("sanitizeText", () => {

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/prisma/schema.prisma
+// server/prisma/schema.prisma
 generator client {
   provider = "prisma-client-js"
 }

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/auth.ts
+// types/auth.ts
 export interface AuthUser {
   id: string;
   email: string;

@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/lib/validations/order.ts
+// lib/validations/order.ts
 import { z } from "zod";
 
 export const checkoutSchema = z.object({

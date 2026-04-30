@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/middlewares/validate.ts
+// server/src/middlewares/validate.ts
 import type { NextFunction, Request, Response } from "express";
 import type { AnyZodObject } from "zod";
 

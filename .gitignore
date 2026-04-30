@@ -1,4 +1,4 @@
-# /Users/kianhongchee/Projects/currency-conversation-fe/.gitignore
+# .gitignore
 # dependencies
 node_modules/
 server/node_modules/

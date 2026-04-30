@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/components/auth/register-form.tsx
+// components/auth/register-form.tsx
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";

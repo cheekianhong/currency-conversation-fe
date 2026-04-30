@@ -1,4 +1,4 @@
-# /Users/kianhongchee/Projects/currency-conversation-fe/server/Dockerfile
+# server/Dockerfile
 ARG NODE_VERSION=22
 
 FROM node:${NODE_VERSION}-alpine AS deps

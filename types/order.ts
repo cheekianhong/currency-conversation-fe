@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/order.ts
+// types/order.ts
 export interface CheckoutInput {
   shippingAddress: string;
 }

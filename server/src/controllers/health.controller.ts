@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/controllers/health.controller.ts
+// server/src/controllers/health.controller.ts
 import type { Request, Response } from "express";
 
 import { ok } from "@/lib/result";

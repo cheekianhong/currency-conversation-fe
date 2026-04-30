@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/jest.config.ts
+// server/jest.config.ts
 import type { Config } from "jest";
 
 const config: Config = {

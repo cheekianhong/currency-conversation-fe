@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/components/ui/input.tsx
+// components/ui/input.tsx
 import { forwardRef, type InputHTMLAttributes } from "react";
 
 import { cn } from "@/lib/utils";

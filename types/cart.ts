@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/cart.ts
+// types/cart.ts
 import type { Product } from "@/types/product";
 
 export interface CartItem {

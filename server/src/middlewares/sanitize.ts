@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/middlewares/sanitize.ts
+// server/src/middlewares/sanitize.ts
 import type { NextFunction, Request, Response } from "express";
 
 import { sanitizeText } from "@/lib/sanitize";

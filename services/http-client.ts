@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/services/http-client.ts
+// services/http-client.ts
 import type { ApiResponse } from "@/types/api";
 
 interface RequestOptions {

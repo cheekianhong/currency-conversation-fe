@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/app/api/health/route.ts
+// app/api/health/route.ts
 import { NextResponse } from "next/server";
 
 export const GET = (): NextResponse => {

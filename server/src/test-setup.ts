@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/test-setup.ts
+// server/src/test-setup.ts
 Object.assign(process.env, {
   NODE_ENV: "test",
   PORT: "4000",

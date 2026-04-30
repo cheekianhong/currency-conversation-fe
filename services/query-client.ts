@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/services/query-client.ts
+// services/query-client.ts
 import { QueryClient } from "@tanstack/react-query";
 
 export const createQueryClient = (): QueryClient => {

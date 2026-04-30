@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/types/next-auth.d.ts
+// types/next-auth.d.ts
 import type { DefaultSession } from "next-auth";
 
 declare module "next-auth" {

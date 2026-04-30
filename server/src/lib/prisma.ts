@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/lib/prisma.ts
+// server/src/lib/prisma.ts
 import { PrismaClient } from "@prisma/client";
 
 const globalForPrisma = global as { prisma?: PrismaClient };

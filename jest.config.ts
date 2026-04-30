@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/jest.config.ts
+// jest.config.ts
 import type { Config } from "jest";
 import nextJest from "next/jest.js";
 

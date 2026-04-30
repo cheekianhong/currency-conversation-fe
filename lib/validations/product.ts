@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/lib/validations/product.ts
+// lib/validations/product.ts
 import { z } from "zod";
 
 export const productListQuerySchema = z.object({

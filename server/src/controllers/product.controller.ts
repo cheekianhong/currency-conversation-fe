@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/controllers/product.controller.ts
+// server/src/controllers/product.controller.ts
 import type { Request, Response } from "express";
 import { z } from "zod";
 
@@ -12,7 +12,10 @@ const productListQuerySchema = z.object({
   q: z.string().trim().max(120).optional(),
 });
 
-export const listProductsController = async (request: Request, response: Response): Promise<Response> => {
+export const listProductsController = async (
+  request: Request,
+  response: Response,
+): Promise<Response> => {
   const parsed = productListQuerySchema.safeParse(request.query);
   if (!parsed.success) {
     throw new AppError("Invalid query parameters", 400, "VALIDATION_ERROR");

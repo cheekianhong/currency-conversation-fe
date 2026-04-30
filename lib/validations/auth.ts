@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/lib/validations/auth.ts
+// lib/validations/auth.ts
 import { z } from "zod";
 
 export const loginSchema = z.object({

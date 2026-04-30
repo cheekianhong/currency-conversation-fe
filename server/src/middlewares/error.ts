@@ -1,4 +1,4 @@
-// /Users/kianhongchee/Projects/currency-conversation-fe/server/src/middlewares/error.ts
+// server/src/middlewares/error.ts
 import type { NextFunction, Request, Response } from "express";
 
 import { AppError } from "@/lib/app-error";
