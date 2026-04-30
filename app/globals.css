@@ -1,0 +1,27 @@
+/* /Users/kianhongchee/Projects/currency-conversation-fe/app/globals.css */
+@import "tailwindcss";
+
+:root {
+  --background: #f7f7f2;
+  --foreground: #152021;
+  --muted: #d5ddd6;
+  --card: #ffffff;
+  --accent: #2b7a78;
+  --danger: #c0392b;
+  --border: #c9d4cb;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: radial-gradient(circle at top left, #edf7f5 0%, var(--background) 50%, #ecf4ef 100%);
+  color: var(--foreground);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}

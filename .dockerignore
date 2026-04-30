@@ -1,0 +1,10 @@
+# /Users/kianhongchee/Projects/currency-conversation-fe/.dockerignore
+node_modules
+.env
+.git
+__tests__
+.next
+coverage
+dist
+server/dist
+server/node_modules

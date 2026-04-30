@@ -1,0 +1,34 @@
+# /Users/kianhongchee/Projects/currency-conversation-fe/.github/workflows/pr.yml
+name: PR Checks
+
+on:
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: yarn
+
+      - name: Install dependencies
+        run: yarn install --immutable
+
+      - name: Lint
+        run: yarn lint
+
+      - name: Type check
+        run: yarn type-check && yarn workspace server build
+
+      - name: Unit tests
+        run: yarn test && yarn workspace server test
+
+      - name: Build frontend
+        run: yarn build
