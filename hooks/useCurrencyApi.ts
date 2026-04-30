@@ -16,7 +16,9 @@ interface ConversionResponse {
 }
 
 const baseUrl =
-  process.env.NEXT_PUBLIC_INTERNAL_API_URL || process.env.NEXT_PUBLIC_INTERNAL_API_URL || "";
+  process.env.NEXT_PUBLIC_INTERNAL_API_URL ||
+  process.env.INTERNAL_API_URL ||
+  "https://currency-conversation-be.onrender.com";
 
 export const useCurrencies = () => {
   return useQuery({
