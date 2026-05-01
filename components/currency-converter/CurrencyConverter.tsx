@@ -246,11 +246,11 @@ const CurrencyConverter: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectingField, setSelectingField] = useState<"from" | "to" | null>(null);
 
-  const { data: conversion } = useExchangeRate(
-    fromCurrency,
-    toCurrency,
-    parseFloat(rawAmount) || 0,
-  );
+  const {
+    data: conversion,
+    isPending,
+    isError,
+  } = useExchangeRate(fromCurrency, toCurrency, parseFloat(rawAmount) || 0);
 
   const rate = conversion?.data.rate ?? 0; // Fallback to mockup value if no API
 
@@ -350,9 +350,13 @@ const CurrencyConverter: React.FC = () => {
             <p className="mb-[6px] text-[15px] font-medium tracking-tight text-[#9CA3AF]">
               Indicative Exchange Rate
             </p>
-            <p className="m-0 text-[18px] font-bold text-[#111827]">
-              1 {fromCurrency} = {rate.toFixed(4).replace(/\.?0+$/, "")} {toCurrency}
-            </p>
+            {isPending || isError ? (
+              <div className="h-[27px] w-[200px] animate-pulse rounded bg-gray-200" />
+            ) : (
+              <p className="m-0 text-[18px] font-bold text-[#111827]">
+                1 {fromCurrency} = {rate.toFixed(4).replace(/\.?0+$/, "")} {toCurrency}
+              </p>
+            )}
           </div>
         </div>
       </div>

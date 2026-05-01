@@ -1,4 +1,4 @@
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, keepPreviousData } from "@tanstack/react-query";
 interface CountriesResponse {
   status: string;
   data: {
@@ -46,5 +46,6 @@ export const useExchangeRate = (from: string, to: string, amount: number) => {
       return response.json();
     },
     enabled: !!from && !!to,
+    placeholderData: keepPreviousData,
   });
 };
